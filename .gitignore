@@ -1,0 +1,27 @@
+# Credentials — never commit
+credentials/*.json
+.env
+
+# Generated outputs — keep directory placeholders, ignore contents
+reports/*
+!reports/.gitkeep
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
